@@ -47,3 +47,6 @@ License information will be provided as the project develops.
 > This repository exists to present the project's vision and future goals. There are currently no releases or installation builds available.
 >
 > Thank you for your interest and patience!
+> Shell Image (Experimental)
+> <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/fa37bce6-52ae-4eb8-831a-7901fbf27dd7" />
+
