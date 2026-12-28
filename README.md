@@ -13,9 +13,7 @@ The Eternal project aims to develop:
 - **EternalOS:** The operating system.
 - **EternalOS Plasma:** The desktop experience powered by KDE Plasma.
 - **Eternal Store:** A unified application store.
-- **Eternal Subsystem for Linux:** Linux distribution integration.
 - **EternalOS Updater:** System and ecosystem updates.
-- **ELGrub:** A graphical and hybrid bootloader.
 
 ## Our Philosophy
 
