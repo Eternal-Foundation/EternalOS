@@ -12,9 +12,8 @@ The Eternal project aims to develop:
 
 - **EternalOS:** The operating system.
 - **EternalOS Plasma:** The desktop experience powered by KDE Plasma.
-- **Eternal Store:** A unified application store.
 - **EternalOS Updater:** System and ecosystem updates.
-
+- 
 ## Our Philosophy
 
 Technology should be accessible to everyone.
